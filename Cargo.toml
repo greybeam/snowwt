@@ -1,6 +1,6 @@
 [package]
 name = "snowwt"
-version = "0.2.0"
+version = "0.3.0"
 edition = "2024"
 keywords = ["snowflake", "jwt", "auth", "login"]
 categories = ["authentication"]
@@ -10,7 +10,7 @@ authors = ["Alexander Hall <alexander@greybeam.ai>"]
 description = "Snowflake JWT+Login parameter generator"
 license = "Apache-2.0 OR MIT"
 # Subject to change
-rust-version = "1.85"
+rust-version = "1.88"
 
 [lints]
 clippy.missing_docs_in_private_items = "warn"
@@ -18,7 +18,7 @@ rust.missing_docs = "warn"
 
 [dependencies]
 base64 = { version = "0.22.1", default-features = false, features = ["alloc"] }
-jsonwebtoken = { version = "10.2.0", default-features = false, features = [
+jsonwebtoken = { version = "12.0.0", default-features = false, features = [
   "rust_crypto",
   "use_pem",
 ] }
